@@ -1,0 +1,49 @@
+@font-face {
+    font-family: 'xeicon';
+    font-style: normal;
+    font-weight: normal;
+    font-display: swap;
+    src: url('https://gaguneb2b.cafe24.com/web/upload/design102/webfont/xeicon_d1/xeicon.eot');
+    src: url('https://gaguneb2b.cafe24.com/web/upload/design102/webfont/xeicon_d1/xeicon.eot#iefix') format('embedded-opentype'),
+        url('../../../ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/xeicon_d1/xeicon.woff2') format('woff2'),
+        url('//ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/xeicon_d1/xeicon.woff') format('woff'),
+        url('//ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/xeicon_d1/xeicon.ttf') format('truetype'),
+        url('//ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/xeicon_d1/xeicon.svg#xeicon') format('svg');
+}
+
+
+@font-face {
+	font-family: 'Pretendard';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400;
+	src: url('../../../ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-Regular.woff2') format('woff2'),
+        url('//ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-Regular.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 500;
+	src: url('../../../ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-Medium.woff2') format('woff2'),
+        url('//ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-Medium.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 600;
+	src: url('../../../ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-SemiBold.woff2') format('woff2'),
+        url('//ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-SemiBold.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 700;
+	src: url('../../../ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-Bold.woff2') format('woff2'),
+        url('//ecimg.cafe24img.com/pg2516b42861771052/gaguneb2b/web/upload/design102/webfont/pretendard_v2_d1/Pretendard-Bold.woff') format('woff');
+}
